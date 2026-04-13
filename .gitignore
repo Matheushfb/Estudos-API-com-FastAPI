@@ -1,0 +1,100 @@
+# =========================
+# Arquivos e pastas do Python
+# =========================
+.app/__pycache__/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribuição / pacotes
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Logs e debug
+*.log
+*.pot
+*.mo
+*.sqlite3
+*.db
+*.pid
+
+# Cache e arquivos temporários
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+.cache/
+.pytest_cache/
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Configurações de IDEs
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Ambiente virtual
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Configurações locais
+*.env.local
+*.env.dev
+*.env.prod
+.env.*
+
+# Testes
+.coverage
+coverage.xml
+htmlcov/
+.tox/
+.nox/
+
+# Ferramentas de lint/format
+.pylint.d/
+ruff_cache/
+.pyre/
+
+# Docker
+docker-compose.override.yml
+.docker/
+*.dockerfile
+
+# Arquivos específicos de FastAPI
+# (se usar templates ou uploads locais)
+uploads/
+staticfiles/
+media/
+
+# Arquivos de documentação gerados
+_site/
+docs/_build/
+
+# Jupyter Notebooks
+.ipynb_checkpoints
+
+# Sistema operacional
+.DS_Store
+Thumbs.db

@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+pydantic-settings
+pytest
+sqlalchemy
+sqlalchemy_utils
+alembic 
+passlib
+python-dotenv
+bcrypt==4.3.0
